@@ -18,6 +18,7 @@ function userInterface(account) {
    // console.log(account)
 }
 
+console.log('i am fucked')
 const accountBalanceGenerator = (userAccount) => {
   setTimeout(() => {
      let balance = userAccount.accountHistory.reduce((sum, val) => sum = val, 0)
